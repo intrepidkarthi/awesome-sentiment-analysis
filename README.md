@@ -6,7 +6,6 @@ Curated list of Sentiment Analysis methods, implementations and misc.
 
 ## Contents
 
-- [DailyVox](https://getdailyvox.com) - iOS voice diary with on-device sentiment analysis for automatic mood detection using Apple's NaturalLanguage framework. ([App Store](https://apps.apple.com/app/id6760454642))
 <!-- TOC -->
 
 - [Contents](#contents)
@@ -139,6 +138,10 @@ position in the social network to aide sentiment analysis. [[paper]](https://arx
 ## Web Apps
 
 * Textalytic [[web]](https://www.textalytic.com)
+
+## Mobile Apps
+
+* [DailyVox](https://getdailyvox.com) - iOS voice diary with on-device sentiment analysis for automatic mood detection using Apple's NaturalLanguage framework. [[App Store]](https://apps.apple.com/app/id6760454642)
 
 ## Contributing
 
