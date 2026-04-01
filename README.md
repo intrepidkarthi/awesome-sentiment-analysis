@@ -24,6 +24,7 @@ Curated list of Sentiment Analysis methods, implementations and misc.
     - [CSharp](#csharp)
 - [SaaS APIs](#saas-apis)
 - [Web Apps](#web-apps)
+- [Mobile Apps](#mobile-apps)
 - [Contributing](#contributing)
 
 <!-- /TOC -->
